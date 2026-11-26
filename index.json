@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "updated":  "2026-11-26T10:00:38Z",
+    "updated":  "2026-11-26T10:26:43Z",
     "manager":  {
                     "versionCode":  63,
                     "versionName":  "1.62",
@@ -42,10 +42,10 @@
                     {
                         "id":  "dashpanel",
                         "title":  "ແຜ່ນ Dashboard",
-                        "version":  47,
+                        "version":  48,
                         "url":  "payload/dashpanel-platform-signed.apk",
-                        "size":  11329695,
-                        "sha256":  "3881aeff365b96e2b259fd3382111dce3d4add16ca5da2be2713dd795d354d78",
+                        "size":  11387127,
+                        "sha256":  "7dc85082668ff09efbd4726a9ac24ea5f86e14efa908689afd354f6cb32fb6ee",
                         "kind":  "app_install"
                     },
                     {
